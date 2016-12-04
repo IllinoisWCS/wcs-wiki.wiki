@@ -2,7 +2,7 @@
 
 Let the treasurer know what material and how much and they will make a bulk purchasing order.
 
-# Get reimbursed for purchases?
+## Get reimbursed for purchases?
 
 Keep an original receipt with the items and the total amount. The treasurer will take that receipt and tape it to a blank sheet of paper and submit it along with a filled-out reimbursement form to the RSO office. Typically, your refund will take place between 2-8 weeks to be processed, maybe longer if you are an international student.
 
