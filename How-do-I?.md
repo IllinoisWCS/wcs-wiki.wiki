@@ -22,3 +22,9 @@ Email Erin Henkelman (erink) 1-2 weeks in advance of the event with the followin
 - Date
 - Time (Always have your timeslot start a half hour earlier than your event start time and end a half hour later than your event end time to allow for proper time for set up and clean up)
 - # of people you're expecting
+
+# Request department purchase for food?
+
+If you're ordering food from a restaurant for an event, you cannot order online. Call the restaurant and place your order. Once you place your order, let them know to deliver to Siebel and let them know that Erin Henkelman from the department will call them with payment information (this is because of rules surrounding tax-exempt organizations and credit cards). Send an email to Erin Henkelman with the restaurant, the details of your order and the subtitle they gave you and she will handle the payment.
+
+During the event, make sure to get an itemized receipt and turn it in to the treasurer who will give it to the department. There is a different process for these kinds of orders.
