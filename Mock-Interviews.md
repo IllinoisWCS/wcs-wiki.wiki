@@ -44,7 +44,7 @@ Example.
 > Not bad eh? This person now has all of the information they need to get started. 
 
 
-##Step 4: Some hints / guiding questions to give if the person is visibly struggling or has turned to you for advice.**
+##Step 4: Some hints / guiding questions to give if the person is visibly struggling or has turned to you for advice.
 
 Ok, so I see you’re using [X data structure] or [X algorithm]. What about [Y]?
 What is the main blocker you’re seeing right now with your algorithm? Let’s brainstorm together how to get around that (reference solution and try not to give answer too quickly). 
@@ -52,7 +52,7 @@ Are there some common algorithms that you can think of that can help solve this 
 
 A lot of these questions will be situation dependent. Try your best not to give the answer right away, but if they are visibly going in the wrong direction from the suggested solutions, definitely try and step in. 
 
-##Step 5: Some follow-up questions to use when appropriate. The first two can always be asked.**
+##Step 5: Some follow-up questions to use when appropriate. The first two can always be asked.
 
 * What is the runtime and space of your algorithm? 
 
@@ -63,7 +63,7 @@ A lot of these questions will be situation dependent. Try your best not to give 
 * I see that you’ve used recursion. What are ways to optimize recursion? [e.g. dynamic programming, recommended for more advanced interviewers] 
 
 
-##Step 6: Feedback and things to look out for**
+##Step 6: Feedback and things to look out for
 
 * Did this person ask any questions at the beginning to clarify the question? Were there any questions you felt that were asked in the middle of coding that could’ve been asked at the beginning? Tell them that. 
 
