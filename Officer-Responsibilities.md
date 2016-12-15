@@ -16,6 +16,10 @@
 ## Treasurer Responsibilities
 
 ## Head of Infrastructure Responsibilities
+- Maintain the WCS Website and other products
+- Admin the WCS organization Github
+- Organize a team of officers and members to work on issues and projects
+- Request resources and ideas for the projects
 
 ## Corporate Chair Responsibilities
 
