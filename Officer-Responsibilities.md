@@ -26,6 +26,14 @@
 ## Mentoring Chair Responsibilities
 
 ## Tech Team Chair Responsibilities
+- Create and maintain tutorials and sample project starters for members
+- Initiate weekly tutorials in the beginning of the school year
+- Organize a project brainstorming session
+- Manage project submissions
+- Hold periodic checkpoints with members with projects
+- Manage Engineering Open House registration
+- Hold office hours and other opportunities for members to receive help
+- Manage Engineering Open House booth and project showcase
 
 ## Social Chair Responsibilities
 
