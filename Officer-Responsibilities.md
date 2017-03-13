@@ -6,7 +6,7 @@
 - Be a good representative for our organization
 - Be aware of events happening during the week and help keep the newsletter accurate
 - Keep the office clean and welcoming for our members
-- Make Facebook Events for your events and promote it in the CS Group
+- Make Facebook Events for your events and promote it
 
 ## President Responsibilities
 - Plan the overall strategy for WCS over the summer 
