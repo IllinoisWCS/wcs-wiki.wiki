@@ -72,5 +72,5 @@
 - Manage project submissions
 - Hold periodic checkpoints with members with projects
 - Manage Engineering Open House registration
-- Hold office hours and other opportunities for members to receive help
+- Hold office hours and other opportunities for EOH projects for members to receive help
 - Manage Engineering Open House booth and project showcase
