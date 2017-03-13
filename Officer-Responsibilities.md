@@ -8,12 +8,32 @@
 - Keep the office clean and welcoming for our members
 
 ## President Responsibilities
+- Plan the overall strategy for WCS over the summer 
+- Actively make sure officers are on-task and assist when needed 
+- Act as a liaison between the WCS and the CS department
+- Attend CS Leadership Committee (CSSLC) meetings with other organizations (ACM, HackIllinois, LCSC, Grad, etc) 
+- Handle external relations with outside organizations 
+- Run Bi-Weekly officer meetings 
 
-## Vice-President Responsibilities
+## External Vice-President Responsibilities
+- Send out the WCS Weekly Newsletter each Sunday 
+- Take care of reimbursement receipts for RSO and Departmental accounts
+- Profile and highlight Alumni and where they are now
+- Handle WCS Social Media Accounts
+- Attend Engineering Council and WIE Advisory Board Meetings and find substitutes to go when needed
 
-## Secretary Responsibilities
+## Internal Vice-President Responsibilities
+- Take notes at officer meetings and relay action items
+- Hold Monthly Lean In Circles on various topics to help our members build skills and meet other members
+- General Meeting
+- Member Enrichment
+- Create events and opportunities to profile graduate students, what they are working on, and get them involved with undergrads  
 
-## Treasurer Responsibilities
+## Social Chair Responsibility
+- Plan Fall & Spring Banquets
+- Member Engagement
+- Member Social Events
+- Plan fundraisers
 
 ## Head of Infrastructure Responsibilities
 - Maintain the WCS Website and other products
@@ -22,8 +42,16 @@
 - Request resources and ideas for the projects
 
 ## Corporate Chair Responsibilities
+- Send out monthly WCS Corporate Updates
+- Set up events with companies, including general meetings
+- Attend Career Fairs/Expos or find company contacts online 
+- Hold events and send out resources to help students with their careers (getting an internship/full-time position, pitching, interviews, negotiating salaries, etc) 
 
-## Mentoring Chair Responsibilities
+## Outreach Chair Responsibilities 
+- Plan outreach events to inspire students to pursue STEM 
+- Help with prospective student initiatives 
+- Organize volunteers for outreach events 
+- Help the CS Department with efforts around admitted students 
 
 ## Tech Team Chair Responsibilities
 - Create and maintain tutorials and sample project starters for members
@@ -34,9 +62,3 @@
 - Manage Engineering Open House registration
 - Hold office hours and other opportunities for members to receive help
 - Manage Engineering Open House booth and project showcase
-
-## Social Chair Responsibilities
-
-## Alumni Chair Responsibilities
-
-## Graduate Chair Responsibilities
