@@ -1,4 +1,4 @@
-# List of Officer
+# List of Officers
 - President
 - External Vice-President
 - Internal Vice-President
