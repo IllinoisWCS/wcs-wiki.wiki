@@ -1,3 +1,13 @@
+# List of Officer
+- President
+- External Vice-President
+- Internal Vice-President
+- Social Chair
+- Head of Infrastructure
+- Corporate Chair
+- Outreach Chair
+- Tech Team Chair
+
 # General Responsibilities
 
 - Hold a weekly office hour (2-3pm)
@@ -39,7 +49,7 @@
 
 ## Head of Infrastructure Responsibilities
 - Maintain the WCS Website and other products
-- Admin the WCS organization Github
+- Administrate the WCS organization Github
 - Organize a team of officers and members to work on issues and projects
 - Request resources and ideas for the projects
 
