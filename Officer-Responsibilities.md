@@ -29,6 +29,7 @@
 - General Meeting
 - Member Enrichment
 - Create events and opportunities to profile graduate students, what they are working on, and get them involved with undergrads  
+- Work with officers to design apparels
 
 ## Social Chair Responsibility
 - Plan Fall & Spring Banquets
