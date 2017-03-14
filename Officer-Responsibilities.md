@@ -35,10 +35,11 @@
 
 ## Internal Vice-President Responsibilities
 - Take notes at officer meetings and relay action items
-- Hold Monthly Lean In Circles on various topics to help our members build skills and meet other members
+- Lead a Committee that
+    - Hold Monthly Lean In Circles on various topics to help our members build skills and meet other members
+    - Create events and opportunities to profile graduate students, what they are working on, and get them involved with undergrads  
+    - Member Enrichment: mock interviews, classes, office hours, school, career
 - General Meeting
-- Member Enrichment
-- Create events and opportunities to profile graduate students, what they are working on, and get them involved with undergrads  
 - Work with officers to design apparels
 
 ## Social Chair Responsibility
@@ -60,10 +61,11 @@
 - Hold events and send out resources to help students with their careers (getting an internship/full-time position, pitching, interviews, negotiating salaries, etc) 
 
 ## Outreach Chair Responsibilities 
-- Plan outreach events to inspire students to pursue STEM 
-- Help with prospective student initiatives 
-- Organize volunteers for outreach events 
-- Help the CS Department with efforts around admitted students 
+- Lead a Committee that
+    - Plan outreach events to inspire students to pursue STEM 
+    - Help with prospective student initiatives 
+    - Organize volunteers for outreach events 
+    - Help the CS Department with efforts around admitted students 
 
 ## Tech Team Chair Responsibilities
 - Create and maintain tutorials and sample project starters for members
