@@ -28,7 +28,7 @@
 
 ## External Vice-President Responsibilities
 - Send out the WCS Weekly Newsletter each Sunday 
-- Take care of reimbursement receipts for RSO and Departmental accounts
+- Take care of reimbursement and purchasing for RSO, Departmental, and Busey accounts
 - Profile and highlight Alumni and where they are now
 - Handle WCS Social Media Accounts
 - Attend Engineering Council and WIE Advisory Board Meetings and find substitutes to go when needed
@@ -45,7 +45,7 @@
 ## Social Chair Responsibility
 - Plan Fall & Spring Banquets
 - Member Engagement
-- Member Social Events
+- Member and Officer Social Events
 - Plan fundraisers
 
 ## Head of Infrastructure Responsibilities
